@@ -1,0 +1,13 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+python-dotenv
+psycopg2-binary
+Werkzeug
+sqlacodegen
+flask-login
+gTTS
+moviepy
+Pillow
+cloudinary
+requests
